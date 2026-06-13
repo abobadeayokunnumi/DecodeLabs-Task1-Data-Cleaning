@@ -24,10 +24,11 @@ dataset provided by DecodeLabs internship company.
 
 ## Before and After Cleaning
 
-![Dirty Data](dirty_data.png)
+![Dirty Data](Dirty_Data.png)
 > Raw dataset before cleaning showing blank CouponCode entries.
 
-![Cleaned Data](cleaned_data.png)
+![Cleaned Data](Cleaned_data.png)
+![Cleaned Data](Cleaned_data2.png)
 > Cleaned dataset with blank CouponCode entries replaced with N/A.
 
 ## Tools Used
